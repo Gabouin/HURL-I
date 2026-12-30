@@ -25,6 +25,8 @@ The goal is to learn how to design technical PCBs. Each function of the satellit
 
 <img width="100%" alt="Heart schematic" src="images/heart-schematic.png" />
 
+[Open the schematic as a PDF](docs/heart-schematic.pdf)
+
 | Block | Main part | What it does |
 |---|---|---|
 | Battery | AO3401A | blocks a battery connected the wrong way round |
@@ -42,7 +44,7 @@ The "remove before flight" jumper (`RBF`) turns the 3.3 V regulator off while it
 
 - `kicad/heart/` - Heart board (KiCad 10 project)
 - `kicad/lib/` - symbols shared by all the boards
-- `docs/` - design notes, starting with the connector pinout
+- `docs/` - connector pinout and schematic PDFs
 - `images/` - pictures used in this README
 
 Each new board gets its own folder in `kicad/`.
