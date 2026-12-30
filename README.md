@@ -1,4 +1,4 @@
-<h1 align="center">CUBESAT</h1>
+<h1 align="center">HURL-I</h1>
 
 <h4 align="center">
 A CubeSat-style payload for a stratospheric balloon, made of custom stacked PCBs.
