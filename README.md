@@ -4,7 +4,7 @@
 A CubeSat-style payload for a stratospheric balloon, made of custom stacked PCBs.
 </h4>
 
-> **Work in progress.** The first board (Heart) is being drawn. Nothing has been built or tested yet.
+> **Work in progress.** The Heart schematic is finished, its layout is next. Nothing has been built or tested yet.
 
 ## About the project
 
@@ -14,7 +14,7 @@ The goal is to learn how to design technical PCBs. Each function of the satellit
 
 | Board | Role | Status |
 |---|---|---|
-| **Heart** | battery, charging, protection, 3.3 V supply | schematic in progress |
+| **Heart** | battery, charging, protection, 3.3 V supply | schematic done, layout next |
 | **Brain** | STM32G4, GPS, LoRa radio, data storage, USB-C | planned |
 | **Eyes** | motion, pressure and temperature sensors, camera | planned |
 | **Ext air / Ext UV** | small outside boards: air temperature, humidity, UV | planned |
